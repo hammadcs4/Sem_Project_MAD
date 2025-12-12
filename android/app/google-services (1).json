@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1056659140838",
+    "project_id": "furnitureapp-24d2e",
+    "storage_bucket": "furnitureapp-24d2e.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1056659140838:android:92d726f9e0f1f86c58cb27",
+        "android_client_info": {
+          "package_name": "com.example.furniture"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDQdkDr8X05apXYDN6bxfLLGeLd24c3QRA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
